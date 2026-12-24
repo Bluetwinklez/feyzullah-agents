@@ -55,7 +55,7 @@
 - **Windows'ta süreç:** `.cmd` ve `.bat` doğrudan spawn edilmez; Node'da EINVAL verir (CVE-2024-27980). İptal ve zaman aşımında `taskkill /pid <pid> /T /F` kullanılır.
 - **Zaman aşımı:** Run başına varsayılan 60 dakika (Ofis `runner.js:151`).
 - **Lisanslı kod:** Paperclip'ten kod kopyalanırsa `THIRD_PARTY.md` dosyasına MIT bildirimi eklenir (commit `cff331f`). Paperclip'in claude adaptörü `dangerouslySkipPermissions` varsayılanını açık tutar; o kısım alınmaz.
-- **Commit:** Kimlik `144558175+Bluetwinklez@users.noreply.github.com`. Mesaj sonu: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- **Commit:** Kimlik `144558175+Bluetwinklez@users.noreply.github.com`. Mesaja imza ya da `Co-Authored-By` satırı eklenmez.
 
 ## Review Focus
 
